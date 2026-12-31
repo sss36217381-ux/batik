@@ -90,3 +90,4 @@ flowchart LR
 Pekan 3 telah diselesaikan dengan sukses. Penerapan teknik *Equivalence Partitioning* dan *Boundary Value Analysis* berhasil membuktikan efektivitas pengujian Black-Box dalam mendeteksi 2 celah aturan bisnis yang krusial pada modul kasir dan mutasi gudang. Celah tersebut kini telah diperbaiki, divalidasi dengan automated tests, dan seluruh 20 pengujian lulus 100%.
 
 Proyek siap untuk melangkah ke **Minggu 4: Advanced Black-Box Testing (Decision Table & State Transition Testing)**.
+

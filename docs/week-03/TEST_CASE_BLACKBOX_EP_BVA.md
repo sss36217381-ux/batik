@@ -66,3 +66,4 @@
 
 ## 4. Kesimpulan Eksekusi Pengujian
 Seluruh 15 skenario pengujian nilai batas (Boundary Value Analysis) dan partisi ekuivalensi (Equivalence Partitioning) di atas telah diotomatisasi pada kelas pengujian `tests/Feature/BlackBoxEpBvaTest.php` dan berstatus **100% PASSED**.
+
